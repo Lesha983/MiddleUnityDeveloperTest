@@ -10,23 +10,6 @@ namespace MiddleUnityDeveloperTest.Saves
     {
         [Inject]
         private ProgressSave ProgressSave { get; set; }
-        
-        [SerializeField]
-        private Button increaseProgressButton;
-        [SerializeField]
-        private Button showProgressButton;
-
-        private void OnEnable()
-        {
-            increaseProgressButton.onClick.AddListener(IncreaseProgress);
-            showProgressButton.onClick.AddListener(ShowProgress);
-        }
-        
-        private void OnDisable()
-        {
-            increaseProgressButton.onClick.RemoveListener(IncreaseProgress);
-            showProgressButton.onClick.RemoveListener(ShowProgress);
-        }
 
         [Button]
         private void IncreaseProgress()
