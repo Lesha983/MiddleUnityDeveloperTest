@@ -1,5 +1,6 @@
 namespace MiddleUnityDeveloperTest
 {
+    using Gameplay;
     using UI;
     using UnityEngine;
     using Zenject;
@@ -17,6 +18,7 @@ namespace MiddleUnityDeveloperTest
         private void Bind()
         {
             Container.Bind<PopupService>().FromInstance(popupService).AsSingle();
+            Container.Bind<GameplayEntityRegistry>().AsSingle().NonLazy();
         }
     }
 }
